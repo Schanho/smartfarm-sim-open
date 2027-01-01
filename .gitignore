@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+.sim_packages/
+sfgym/_cache/
+runs/
+# downloaded from the releases, see README
+/out/
+/assets_src/*
+!/assets_src/LICENSES.csv
+smartfarm_*.tar
+SHA256SUMS

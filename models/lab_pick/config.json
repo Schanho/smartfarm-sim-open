@@ -1,0 +1,16 @@
+{
+ "env": "lab",
+ "task": "fruit",
+ "set": [
+  "policy_obs=\"real\"",
+  "rew_bump=5.0"
+ ],
+ "seed": 0,
+ "envs": 512,
+ "steps": 32,
+ "teach": 3,
+ "net": "512,512,256",
+ "hand": "e346dca7",
+ "warm": 15,
+ "resumed": "yes"
+}

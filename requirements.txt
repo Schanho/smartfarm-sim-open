@@ -1,0 +1,7 @@
+# plain python 3.12 for the generators and the CPU checks, see scripts/setup.sh; Isaac Sim brings its own packages
+numpy==2.5.5
+scipy==1.18.1
+usd-core==25.5.1
+opencv-python-headless==5.1.0.95
+pillow>=10
+shapely>=2.0

@@ -1,0 +1,384 @@
+file,url,author,licence,use
+assets_src/pbr/Cardboard002/,https://ambientcg.com/a/Cardboard002,ambientCG (Lennart Demes),CC0-1.0,"cardboard, clean: harvest boxes"
+assets_src/pbr/Cardboard003/,https://ambientcg.com/a/Cardboard003,ambientCG (Lennart Demes),CC0-1.0,"cardboard, torn"
+assets_src/pbr/Concrete034/,https://ambientcg.com/a/Concrete034,ambientCG (Lennart Demes),CC0-1.0,light smooth concrete: main path
+assets_src/pbr/CorrugatedSteel003/,https://ambientcg.com/a/CorrugatedSteel003,ambientCG (Lennart Demes),CC0-1.0,"corrugated sheet, stained white paint"
+assets_src/pbr/CorrugatedSteel005/,https://ambientcg.com/a/CorrugatedSteel005,ambientCG (Lennart Demes),CC0-1.0,"corrugated sheet, bare; its height map can serve corrugated plastic"
+assets_src/pbr/Fabric010/,https://ambientcg.com/a/Fabric010,ambientCG (Lennart Demes),CC0-1.0,"flat-tape basket weave with opacity: shade cloth, woven sack, tape pattern for ground cover"
+assets_src/pbr/Fabric060/,https://ambientcg.com/a/Fabric060,ambientCG (Lennart Demes),CC0-1.0,"very fine white weave: screens, work clothes"
+assets_src/pbr/Fabric062/,https://ambientcg.com/a/Fabric062,ambientCG (Lennart Demes),CC0-1.0,white coarse weave (size 0.40 m stated by ambientCG)
+assets_src/pbr/Fabric081C/,https://ambientcg.com/a/Fabric081C,ambientCG (Lennart Demes),CC0-1.0,"coated white fabric: tarpaulin, side curtain"
+assets_src/pbr/Fabric082A/,https://ambientcg.com/a/Fabric082A,ambientCG (Lennart Demes),CC0-1.0,"coated grey-white fabric, rough: tarpaulin"
+assets_src/pbr/Fingerprints002/,https://ambientcg.com/a/Fingerprints002,ambientCG (Lennart Demes),CC0-1.0,overlapping prints
+assets_src/pbr/Fingerprints004/,https://ambientcg.com/a/Fingerprints004,ambientCG (Lennart Demes),CC0-1.0,"one hand print, decal"
+assets_src/pbr/Fingerprints008/,https://ambientcg.com/a/Fingerprints008,ambientCG (Lennart Demes),CC0-1.0,"handling grease: grips, crates"
+assets_src/pbr/Foil001/,https://ambientcg.com/a/Foil001,ambientCG (Lennart Demes),CC0-1.0,strongly wrinkled foil: normal map for PE film (set metallic 0)
+assets_src/pbr/Foil003/,https://ambientcg.com/a/Foil003,ambientCG (Lennart Demes),CC0-1.0,"softly wrinkled foil: normal map for PE film, reflective mulch"
+assets_src/pbr/Footsteps001/,https://ambientcg.com/a/Footsteps001,ambientCG (Lennart Demes),CC0-1.0,shoe outlines in soft ground (outline used in ground cloth)
+assets_src/pbr/Footsteps003/,https://ambientcg.com/a/Footsteps003,ambientCG (Lennart Demes),CC0-1.0,"walking track, strip"
+assets_src/pbr/Gravel022/,https://ambientcg.com/a/Gravel022,ambientCG (Lennart Demes),CC0-1.0,grey-brown gravel: outside paths
+assets_src/pbr/Gravel023/,https://ambientcg.com/a/Gravel023,ambientCG (Lennart Demes),CC0-1.0,white gravel; at about 0.25 m also a perlite bed
+assets_src/pbr/Gravel026/,https://ambientcg.com/a/Gravel026,ambientCG (Lennart Demes),CC0-1.0,mixed gravel
+assets_src/pbr/Ground048/,https://ambientcg.com/a/Ground048,ambientCG (Lennart Demes),CC0-1.0,"dark brown soil scan, 4K (1.40 m stated by ambientCG): soil under the cloth edge, pots"
+assets_src/pbr/Ground082L/,https://ambientcg.com/a/Ground082L,ambientCG (Lennart Demes),CC0-1.0,same at larger scale
+assets_src/pbr/Ground082S/,https://ambientcg.com/a/Ground082S,ambientCG (Lennart Demes),CC0-1.0,"bark and chip soil, 4K: coarse coir chips"
+assets_src/pbr/LeafSet008/,https://ambientcg.com/a/LeafSet008,ambientCG (Lennart Demes),CC0-1.0,yellowing leaf cards with opacity: colour reference for old leaves
+assets_src/pbr/LeafSet011/,https://ambientcg.com/a/LeafSet011,ambientCG (Lennart Demes),CC0-1.0,"dead brown leaf cards with opacity: litter, colour reference for old leaves"
+assets_src/pbr/LeafSet015/,https://ambientcg.com/a/LeafSet015,ambientCG (Lennart Demes),CC0-1.0,red-purple leaf cards with opacity: colour reference for red old leaves
+assets_src/pbr/Leaking001/,https://ambientcg.com/a/Leaking001,ambientCG (Lennart Demes),CC0-1.0,grime hanging from an upper edge (used in gutter)
+assets_src/pbr/Leaking003/,https://ambientcg.com/a/Leaking003,ambientCG (Lennart Demes),CC0-1.0,"same, other pattern (used in gutter)"
+assets_src/pbr/Leaking006/,https://ambientcg.com/a/Leaking006,ambientCG (Lennart Demes),CC0-1.0,"single sandy run, decal"
+assets_src/pbr/Leaking007/,https://ambientcg.com/a/Leaking007,ambientCG (Lennart Demes),CC0-1.0,"green-brown dirt rising from a lower edge (used in gutter): post feet, walls"
+assets_src/pbr/Leaking009/,https://ambientcg.com/a/Leaking009,ambientCG (Lennart Demes),CC0-1.0,"same, lower (used in gutter)"
+assets_src/pbr/Leaking010C/,https://ambientcg.com/a/Leaking010C,ambientCG (Lennart Demes),CC0-1.0,"single brown run, decal: bolt holes"
+assets_src/pbr/Leaking011C/,https://ambientcg.com/a/Leaking011C,ambientCG (Lennart Demes),CC0-1.0,"single green run, decal"
+assets_src/pbr/Leaking012B/,https://ambientcg.com/a/Leaking012B,ambientCG (Lennart Demes),CC0-1.0,"water film runs, roughness and normal: film, glass"
+assets_src/pbr/Leaking013C/,https://ambientcg.com/a/Leaking013C,ambientCG (Lennart Demes),CC0-1.0,"condensation drops, dense: film, glass"
+assets_src/pbr/Leaking014C/,https://ambientcg.com/a/Leaking014C,ambientCG (Lennart Demes),CC0-1.0,condensation drops starting to run
+assets_src/pbr/Leaking015C/,https://ambientcg.com/a/Leaking015C,ambientCG (Lennart Demes),CC0-1.0,fine water runs (used in gutter)
+assets_src/pbr/Leaking016B/,https://ambientcg.com/a/Leaking016B,ambientCG (Lennart Demes),CC0-1.0,meandering water runs
+assets_src/pbr/Leaking018C/,https://ambientcg.com/a/Leaking018C,ambientCG (Lennart Demes),CC0-1.0,dense water runs
+assets_src/pbr/Metal009/,https://ambientcg.com/a/Metal009,ambientCG (Lennart Demes),CC0-1.0,"brushed steel: tools, shafts"
+assets_src/pbr/Metal014/,https://ambientcg.com/a/Metal014,ambientCG (Lennart Demes),CC0-1.0,"galvanised steel, weathered, mottled: old posts"
+assets_src/pbr/Metal037/,https://ambientcg.com/a/Metal037,ambientCG (Lennart Demes),CC0-1.0,"galvanised steel, visible spangle: posts, gutter brackets (library: galvanised_new)"
+assets_src/pbr/Metal038/,https://ambientcg.com/a/Metal038,ambientCG (Lennart Demes),CC0-1.0,"galvanised steel, plain with a few scratches: thin tubes"
+assets_src/pbr/Metal039/,https://ambientcg.com/a/Metal039,ambientCG (Lennart Demes),CC0-1.0,"galvanised steel, matt: trusses, tubes"
+assets_src/pbr/Metal044B/,https://ambientcg.com/a/Metal044B,ambientCG (Lennart Demes),CC0-1.0,"aluminium, rough and stained: glazing bars, gutters"
+assets_src/pbr/Metal049A/,https://ambientcg.com/a/Metal049A,ambientCG (Lennart Demes),CC0-1.0,"polished metal, roughness 0.03: fittings only"
+assets_src/pbr/Metal050C/,https://ambientcg.com/a/Metal050C,ambientCG (Lennart Demes),CC0-1.0,"aluminium, worn: greenhouse glazing bars"
+assets_src/pbr/Metal051A/,https://ambientcg.com/a/Metal051A,ambientCG (Lennart Demes),CC0-1.0,"brushed aluminium with circular marks, clean: profiles, plates"
+assets_src/pbr/Metal051B/,https://ambientcg.com/a/Metal051B,ambientCG (Lennart Demes),CC0-1.0,"same, slightly dirty"
+assets_src/pbr/Metal061C/,https://ambientcg.com/a/Metal061C,ambientCG (Lennart Demes),CC0-1.0,"zinc with water marks: base plates, lower part of posts"
+assets_src/pbr/PaintedMetal010/,https://ambientcg.com/a/PaintedMetal010,ambientCG (Lennart Demes),CC0-1.0,"white painted steel with rust chips: heating rails, old frames"
+assets_src/pbr/PaintedMetal012/,https://ambientcg.com/a/PaintedMetal012,ambientCG (Lennart Demes),CC0-1.0,"white painted steel, chipped to metal: frames, cart rails"
+assets_src/pbr/Paper006/,https://ambientcg.com/a/Paper006,ambientCG (Lennart Demes),CC0-1.0,"brown paper: labels, bags"
+assets_src/pbr/Plastic006/,https://ambientcg.com/a/Plastic006,ambientCG (Lennart Demes),CC0-1.0,"glossy black plastic with streaks: PE pipe, film"
+assets_src/pbr/Plastic010/,https://ambientcg.com/a/Plastic010,ambientCG (Lennart Demes),CC0-1.0,"light grey plastic: electrical boxes, PVC pipe"
+assets_src/pbr/Plastic011/,https://ambientcg.com/a/Plastic011,ambientCG (Lennart Demes),CC0-1.0,"dark grey plastic: drippers, fittings"
+assets_src/pbr/Plastic012A/,https://ambientcg.com/a/Plastic012A,ambientCG (Lennart Demes),CC0-1.0,"black plastic, fine grain: irrigation pipe"
+assets_src/pbr/Plastic012B/,https://ambientcg.com/a/Plastic012B,ambientCG (Lennart Demes),CC0-1.0,"black plastic, worn: irrigation pipe on the floor"
+assets_src/pbr/Plastic013A/,https://ambientcg.com/a/Plastic013A,ambientCG (Lennart Demes),CC0-1.0,"clean white plastic: clips, trays, boxes"
+assets_src/pbr/Plastic013B/,https://ambientcg.com/a/Plastic013B,ambientCG (Lennart Demes),CC0-1.0,"scratched white plastic: crates, boxes"
+assets_src/pbr/Plastic018B/,https://ambientcg.com/a/Plastic018B,ambientCG (Lennart Demes),CC0-1.0,"dirty grey plastic: tint for pipe, covers"
+assets_src/pbr/Rope001/,https://ambientcg.com/a/Rope001,ambientCG (Lennart Demes),CC0-1.0,twisted fibre rope; tint light blue for the leaf string
+assets_src/pbr/Rope002/,https://ambientcg.com/a/Rope002,ambientCG (Lennart Demes),CC0-1.0,steel wire rope: gutter hanging wires
+assets_src/pbr/Rubber001/,https://ambientcg.com/a/Rubber001,ambientCG (Lennart Demes),CC0-1.0,speckled rubber mat
+assets_src/pbr/Rubber004/,https://ambientcg.com/a/Rubber004,ambientCG (Lennart Demes),CC0-1.0,"rubber: wheels, hose, feet"
+assets_src/pbr/ScatteredLeaves006/,https://ambientcg.com/a/ScatteredLeaves006,ambientCG (Lennart Demes),CC0-1.0,dry leaves with opacity: outside
+assets_src/pbr/Scratches001/,https://ambientcg.com/a/Scratches001,ambientCG (Lennart Demes),CC0-1.0,parallel fine scratches
+assets_src/pbr/Scratches002/,https://ambientcg.com/a/Scratches002,ambientCG (Lennart Demes),CC0-1.0,curved deep scratches
+assets_src/pbr/Scratches003/,https://ambientcg.com/a/Scratches003,ambientCG (Lennart Demes),CC0-1.0,random fine scratches (used in gutter)
+assets_src/pbr/Scratches004/,https://ambientcg.com/a/Scratches004,ambientCG (Lennart Demes),CC0-1.0,parallel hairlines
+assets_src/pbr/Scratches005/,https://ambientcg.com/a/Scratches005,ambientCG (Lennart Demes),CC0-1.0,hairlines with a few long ones (used in gutter)
+assets_src/pbr/Smear002/,https://ambientcg.com/a/Smear002,ambientCG (Lennart Demes),CC0-1.0,"oily smear, roughness only"
+assets_src/pbr/Smear004/,https://ambientcg.com/a/Smear004,ambientCG (Lennart Demes),CC0-1.0,"wipe marks, roughness only: glass"
+assets_src/pbr/StickSet001/,https://ambientcg.com/a/StickSet001,ambientCG (Lennart Demes),CC0-1.0,small sticks with opacity: litter
+assets_src/pbr/Styrofoam001/,https://ambientcg.com/a/Styrofoam001,ambientCG (Lennart Demes),CC0-1.0,"polystyrene, smooth: EPS beds and boxes (also for EPS gutters)"
+assets_src/pbr/Styrofoam003/,https://ambientcg.com/a/Styrofoam003,ambientCG (Lennart Demes),CC0-1.0,polystyrene with dents
+assets_src/pbr/Styrofoam005/,https://ambientcg.com/a/Styrofoam005,ambientCG (Lennart Demes),CC0-1.0,polystyrene with visible beads
+assets_src/pbr/SurfaceImperfections001/,https://ambientcg.com/a/SurfaceImperfections001,ambientCG (Lennart Demes),CC0-1.0,round water-drop dirt
+assets_src/pbr/SurfaceImperfections002/,https://ambientcg.com/a/SurfaceImperfections002,ambientCG (Lennart Demes),CC0-1.0,"round water-drop dirt, dense"
+assets_src/pbr/SurfaceImperfections003/,https://ambientcg.com/a/SurfaceImperfections003,ambientCG (Lennart Demes),CC0-1.0,vertical wipe streaks
+assets_src/pbr/SurfaceImperfections007/,https://ambientcg.com/a/SurfaceImperfections007,ambientCG (Lennart Demes),CC0-1.0,dried drop rings (used in gutter)
+assets_src/pbr/SurfaceImperfections008/,https://ambientcg.com/a/SurfaceImperfections008,ambientCG (Lennart Demes),CC0-1.0,large cloudy grime (used in ground cloth)
+assets_src/pbr/SurfaceImperfections009/,https://ambientcg.com/a/SurfaceImperfections009,ambientCG (Lennart Demes),CC0-1.0,dense splatter
+assets_src/pbr/SurfaceImperfections010/,https://ambientcg.com/a/SurfaceImperfections010,ambientCG (Lennart Demes),CC0-1.0,"long runs: glass, film"
+assets_src/pbr/SurfaceImperfections011/,https://ambientcg.com/a/SurfaceImperfections011,ambientCG (Lennart Demes),CC0-1.0,"smeared drops: glass, film"
+assets_src/pbr/SurfaceImperfections012/,https://ambientcg.com/a/SurfaceImperfections012,ambientCG (Lennart Demes),CC0-1.0,"fine splatter: gutters, posts"
+assets_src/pbr/SurfaceImperfections013/,https://ambientcg.com/a/SurfaceImperfections013,ambientCG (Lennart Demes),CC0-1.0,"hair, dust, crumbs"
+assets_src/pbr/SurfaceImperfections014/,https://ambientcg.com/a/SurfaceImperfections014,ambientCG (Lennart Demes),CC0-1.0,grunge (used in ground cloth)
+assets_src/pbr/SurfaceImperfections015/,https://ambientcg.com/a/SurfaceImperfections015,ambientCG (Lennart Demes),CC0-1.0,grunge (used in gutter)
+assets_src/pbr/SurfaceImperfections016/,https://ambientcg.com/a/SurfaceImperfections016,ambientCG (Lennart Demes),CC0-1.0,grunge (used in ground cloth)
+assets_src/pbr/SurfaceImperfections017/,https://ambientcg.com/a/SurfaceImperfections017,ambientCG (Lennart Demes),CC0-1.0,dust with run-off (used in gutter)
+assets_src/pbr/SurfaceImperfections018/,https://ambientcg.com/a/SurfaceImperfections018,ambientCG (Lennart Demes),CC0-1.0,light dust with drops
+assets_src/pbr/SurfaceImperfections019/,https://ambientcg.com/a/SurfaceImperfections019,ambientCG (Lennart Demes),CC0-1.0,dense dust: horizontal faces
+assets_src/pbr/Tape004/,https://ambientcg.com/a/Tape004,ambientCG (Lennart Demes),CC0-1.0,brown tape strips with opacity: boxes
+assets_src/pbr/WrinklesBrush001/,https://ambientcg.com/a/WrinklesBrush001,ambientCG (Lennart Demes),CC0-1.0,"wrinkle height stamp: film, cloth, bags"
+assets_src/pbr/WrinklesBrush002/,https://ambientcg.com/a/WrinklesBrush002,ambientCG (Lennart Demes),CC0-1.0,wrinkle height stamp
+assets_src/pbr/WrinklesBrush003/,https://ambientcg.com/a/WrinklesBrush003,ambientCG (Lennart Demes),CC0-1.0,wrinkle height stamp
+assets_src/pbr/WrinklesBrush004/,https://ambientcg.com/a/WrinklesBrush004,ambientCG (Lennart Demes),CC0-1.0,wrinkle height stamp
+assets_src/pbr/brown_mud_02/,https://polyhaven.com/a/brown_mud_02,Rob Tuytel,CC0-1.0,wet mud: outside
+assets_src/pbr/brushed_concrete/,https://polyhaven.com/a/brushed_concrete,Dario Barresi; Dimitrios Savva,CC0-1.0,concrete: work area
+assets_src/pbr/concrete_floor_02/,https://polyhaven.com/a/concrete_floor_02,Rob Tuytel,CC0-1.0,old stained concrete
+assets_src/pbr/concrete_floor_worn_001/,https://polyhaven.com/a/concrete_floor_worn_001,Dimitrios Savva; Rico Cilliers,CC0-1.0,worn smooth concrete: centre aisle
+assets_src/pbr/corrugated_iron/,https://polyhaven.com/a/corrugated_iron,Jenelle van Heerden; Dimitrios Savva,CC0-1.0,"galvanised corrugated sheet, clean: walls, skirting"
+assets_src/pbr/dirty_concrete/,https://polyhaven.com/a/dirty_concrete,Rob Tuytel,CC0-1.0,concrete with stains and debris
+assets_src/pbr/farm_soil/,https://polyhaven.com/a/farm_soil,Amal Kumar,CC0-1.0,"tilled farm soil: outside, soil beds"
+assets_src/pbr/gravel_floor_02/,https://polyhaven.com/a/gravel_floor_02,Jenelle van Heerden; Dimitrios Savva,CC0-1.0,white-grey gravel: greenhouse floor strips
+assets_src/pbr/gravel_stones/,https://polyhaven.com/a/gravel_stones,Amal Kumar,CC0-1.0,dark crushed stone
+assets_src/pbr/hessian_380/,https://polyhaven.com/a/hessian_380,colormass; Rico Cilliers,CC0-1.0,jute cloth: sacks
+assets_src/pbr/weathered_pvc_tank/,https://polyhaven.com/a/weathered_pvc_tank,Amal Kumar,CC0-1.0,"dirty cream PVC with seams: water tank, second reference for old white plastic"
+assets_src/pbr/worn_corrugated_iron/,https://polyhaven.com/a/worn_corrugated_iron,Jenelle van Heerden; Dimitrios Savva,CC0-1.0,old painted corrugated sheet: shed
+assets_src/hdri/IndoorEnvironmentHDRI005/,https://ambientcg.com/a/IndoorEnvironmentHDRI005,ambientCG (Lennart Demes),CC0-1.0,"hall with glass roof: reflections only, source is clipped at 2.0"
+assets_src/hdri/abandoned_greenhouse/,https://polyhaven.com/a/abandoned_greenhouse,Andreas Mischok,CC0-1.0,"glass greenhouse interior, overcast: best reflection and fill map, distant background"
+assets_src/hdri/aloe_farm_shade_house/,https://polyhaven.com/a/aloe_farm_shade_house,Dimitrios Savva; Jarod Guest,CC0-1.0,green net house with rows of plants: background (greenish light)
+assets_src/hdri/cloudy_netted_nursery/,https://polyhaven.com/a/cloudy_netted_nursery,Dimitrios Savva; Jarod Guest,CC0-1.0,"nursery under net: background, side light"
+assets_src/hdri/farm_field_puresky/,https://polyhaven.com/a/farm_field_puresky,Dimitrios Savva; Jarod Guest,CC0-1.0,"bright, thin cloud, no hard sun"
+assets_src/hdri/farmland_overcast/,https://polyhaven.com/a/farmland_overcast,Grzegorz Wronkowski,CC0-1.0,overcast farmland with horizon: background outside the walls
+assets_src/hdri/kloofendal_43d_clear_puresky/,https://polyhaven.com/a/kloofendal_43d_clear_puresky,Greg Zaal,CC0-1.0,clear sky with sun
+assets_src/hdri/kloofendal_48d_partly_cloudy_puresky/,https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky,Greg Zaal; Jarod Guest,CC0-1.0,sun between clouds: closest to farm_target_picture
+assets_src/hdri/kloofendal_misty_morning_puresky/,https://polyhaven.com/a/kloofendal_misty_morning_puresky,Greg Zaal,CC0-1.0,"soft misty morning, very even"
+assets_src/hdri/kloofendal_overcast_puresky/,https://polyhaven.com/a/kloofendal_overcast_puresky,Greg Zaal,CC0-1.0,overcast: closest to the own farm video
+assets_src/hdri/qwantani_morning_puresky/,https://polyhaven.com/a/qwantani_morning_puresky,Jarod Guest,CC0-1.0,clear low morning sun
+assets_src/hdri/qwantani_noon_puresky/,https://polyhaven.com/a/qwantani_noon_puresky,Greg Zaal; Jarod Guest,CC0-1.0,"clear sky, hard sun"
+assets_src/hdri/roof_garden/,https://polyhaven.com/a/roof_garden,Andreas Mischok,CC0-1.0,"planted hall under a transparent roof: soft indoor daylight, green reflections"
+assets_src/props/3DCucumber001/,https://ambientcg.com/a/3DCucumber001,ambientCG (Lennart Demes),CC0-1.0,"SCANNED CUCUMBER 0.30 m, 5000 triangles, 4K: reference and possible fruit for the cucumber scene"
+assets_src/props/Barrel_02/,https://polyhaven.com/a/Barrel_02,Jorge Camacho,CC0-1.0,"blue drum: nutrient tank (original USD points to a missing roughness file, the wrapper does not)"
+assets_src/props/calathea_orbifolia_01/,https://polyhaven.com/a/calathea_orbifolia_01,Rob Tuytel; Rico Cilliers,CC0-1.0,PLANT EXAMPLE
+assets_src/props/cardboard_box_01/,https://polyhaven.com/a/cardboard_box_01,Rahul Chaudhary,CC0-1.0,used box
+assets_src/props/celandine_01/,https://polyhaven.com/a/celandine_01,Rob Tuytel; Rico Cilliers,CC0-1.0,"PLANT EXAMPLE, weed"
+assets_src/props/clipboard/,https://polyhaven.com/a/clipboard,ProgrammerOnCoffee,CC0-1.0,clipboard
+assets_src/props/compost_bag_02/,https://polyhaven.com/a/compost_bag_02,Satyaki Mandal,CC0-1.0,open bag with substrate
+assets_src/props/compost_bags/,https://polyhaven.com/a/compost_bags,James Ray Cock,CC0-1.0,"substrate bags, 4 pieces, fictional brand text"
+assets_src/props/dandelion_01/,https://polyhaven.com/a/dandelion_01,Rob Tuytel; Rico Cilliers,CC0-1.0,"PLANT EXAMPLE, weed"
+assets_src/props/dry_quiver_leaf/,https://polyhaven.com/a/dry_quiver_leaf,Greg Zaal; Rico Cilliers,CC0-1.0,dry shrivelled leaves: example for hanging old leaves
+assets_src/props/dustpan/,https://polyhaven.com/a/dustpan,Balen,CC0-1.0,dustpan
+assets_src/props/garden_gloves_01/,https://polyhaven.com/a/garden_gloves_01,Satyaki Mandal,CC0-1.0,work gloves
+assets_src/props/garden_hose_wall_mounted_01/,https://polyhaven.com/a/garden_hose_wall_mounted_01,Kuutti Siitonen,CC0-1.0,coiled hose
+assets_src/props/garden_sprinkler_01/,https://polyhaven.com/a/garden_sprinkler_01,Amal Kumar,CC0-1.0,sprinkler
+assets_src/props/hand_truck/,https://polyhaven.com/a/hand_truck,Mutanzom3D,CC0-1.0,hand truck
+assets_src/props/industrial_pastic_container/,https://polyhaven.com/a/industrial_pastic_container,Galo Benivegna,CC0-1.0,blue lidded container
+assets_src/props/industrial_storage_cart/,https://polyhaven.com/a/industrial_storage_cart,Jule Bielitz,CC0-1.0,"work cart, large"
+assets_src/props/korean_fire_extinguisher_01/,https://polyhaven.com/a/korean_fire_extinguisher_01,UM JOORIN,CC0-1.0,extinguisher with Korean base
+assets_src/props/lightbulb_led/,https://polyhaven.com/a/lightbulb_led,Josh Dean,CC0-1.0,LED bulb
+assets_src/props/modular_electric_cables/,https://polyhaven.com/a/modular_electric_cables,Kuutti Siitonen,CC0-1.0,49 cable and conduit parts
+assets_src/props/modular_pipes/,https://polyhaven.com/a/modular_pipes,Kuutti Siitonen,CC0-1.0,106 PVC and metal pipe parts
+assets_src/props/modular_pipes_plastic_01/,https://polyhaven.com/a/modular_pipes_plastic_01,Amal Kumar,CC0-1.0,"19 garden pipe parts, taps, hose"
+assets_src/props/moss_01/,https://polyhaven.com/a/moss_01,Rob Tuytel,CC0-1.0,moss tufts
+assets_src/props/mounted_fluorescent_lights/,https://polyhaven.com/a/mounted_fluorescent_lights,Ulan Cabanilla,CC0-1.0,light fittings
+assets_src/props/multi_cleaner_5_litre/,https://polyhaven.com/a/multi_cleaner_5_litre,James Ray Cock,CC0-1.0,"5 l canister, label text is a cleaner"
+assets_src/props/nettle_plant/,https://polyhaven.com/a/nettle_plant,Rob Tuytel; Rico Cilliers,CC0-1.0,"PLANT EXAMPLE: serrated, pleated leaves, closest to strawberry; has a dry colour map"
+assets_src/props/periwinkle_plant/,https://polyhaven.com/a/periwinkle_plant,Amal Kumar,CC0-1.0,PLANT EXAMPLE
+assets_src/props/plastic_bottle_gallon/,https://polyhaven.com/a/plastic_bottle_gallon,Rahul Chaudhary,CC0-1.0,nutrient bottle
+assets_src/props/plastic_broom/,https://polyhaven.com/a/plastic_broom,L,CC0-1.0,broom
+assets_src/props/plastic_container/,https://polyhaven.com/a/plastic_container,PierreB3D,CC0-1.0,storage box with lid
+assets_src/props/plastic_crate_01/,https://polyhaven.com/a/plastic_crate_01,PierreB3D,CC0-1.0,"red crate, has a fictional brand text"
+assets_src/props/plastic_crate_02/,https://polyhaven.com/a/plastic_crate_02,Fabi_G,CC0-1.0,"harvest crate 0.51 x 0.41 x 0.25 m, white in the wrapper (yellow in the MaterialX original)"
+assets_src/props/plastic_crate_03/,https://polyhaven.com/a/plastic_crate_03,Pacific Penguin,CC0-1.0,red crate
+assets_src/props/plastic_monobloc_chair_01/,https://polyhaven.com/a/plastic_monobloc_chair_01,Kuutti Siitonen,CC0-1.0,chair
+assets_src/props/potted_plant_01/,https://polyhaven.com/a/potted_plant_01,Rico Cilliers,CC0-1.0,"PLANT EXAMPLE: 176k triangles, dense foliage"
+assets_src/props/potted_plant_02/,https://polyhaven.com/a/potted_plant_02,Rico Cilliers,CC0-1.0,PLANT EXAMPLE: large leaves
+assets_src/props/power_box_01/,https://polyhaven.com/a/power_box_01,Rico Cilliers; Yann Kervran,CC0-1.0,"electric box, open"
+assets_src/props/root_cluster_02/,https://polyhaven.com/a/root_cluster_02,Jenelle van Heerden,CC0-1.0,roots on soil
+assets_src/props/rubber_boots/,https://polyhaven.com/a/rubber_boots,L,CC0-1.0,"boots, clean and dirty pair"
+assets_src/props/security_camera_01/,https://polyhaven.com/a/security_camera_01,Alexander Otterbeck; Yann Kervran,CC0-1.0,camera housing
+assets_src/props/seeding_tray_01/,https://polyhaven.com/a/seeding_tray_01,Satyaki Mandal,CC0-1.0,black 3 x 3 seeding tray
+assets_src/props/tool_cart/,https://polyhaven.com/a/tool_cart,Savva Zakharov,CC0-1.0,work cart
+assets_src/props/trashbag/,https://polyhaven.com/a/trashbag,Benny Weimer,CC0-1.0,"black bag: leaf waste, also a model for wrinkled film"
+assets_src/props/trowel_01/,https://polyhaven.com/a/trowel_01,Satyaki Mandal,CC0-1.0,trowel
+assets_src/props/weed_plant_02/,https://polyhaven.com/a/weed_plant_02,Rob Tuytel; Rico Cilliers,CC0-1.0,"PLANT EXAMPLE: leaves with holes, brown spots, one dying leaf"
+assets_src/props/worn_metal_rack/,https://polyhaven.com/a/worn_metal_rack,Luca B,CC0-1.0,steel rack
+assets_src/prepared/materials/ground_cloth_white/,generated in this project (sfgen/); masks and metal maps from ambientCG,this project; ambientCG (Lennart Demes),CC0-1.0,derived material
+assets_src/prepared/materials/gutter_white_plastic/,generated in this project (sfgen/); masks and metal maps from ambientCG,this project; ambientCG (Lennart Demes),CC0-1.0,derived material
+assets_src/prepared/materials/substrate_coco_peat/,generated in this project (sfgen/); masks and metal maps from ambientCG,this project; ambientCG (Lennart Demes),CC0-1.0,derived material
+assets_src/prepared/materials/metal/,generated in this project (sfgen/); masks and metal maps from ambientCG,this project; ambientCG (Lennart Demes),CC0-1.0,derived material
+assets_src/prepared/props/,generated in this project (sfgen/wrap_props.py); refers to the Poly Haven models in assets_src/props/,this project,CC0-1.0,wrapper USD files with plain materials
+assets_src/flowers_cucumber/inat_119900957.jpg,https://www.inaturalist.org/photos/119900957,Chris Hughes,CC-BY-4.0,flower
+assets_src/flowers_cucumber/inat_220475716.jpg,https://www.inaturalist.org/photos/220475716,L.J. Lamera,CC-BY-4.0,flower
+assets_src/flowers_cucumber/inat_722861913.jpg,https://www.inaturalist.org/photos/722861913,Alex Abair,CC-BY-4.0,flower
+assets_src/flowers_cucumber/inat_87349358.jpg,https://www.inaturalist.org/photos/87349358,hisnameis mitchell,CC-BY-4.0,flower
+assets_src/flowers_strawberry/inat_135765224.jpg,https://www.inaturalist.org/photos/135765224,Mikhail Morozov,CC-BY-4.0,"flower, petals"
+assets_src/flowers_strawberry/inat_56910503.jpg,https://www.inaturalist.org/photos/56910503,"iNaturalist user (CC0, see page)",CC0-1.0,"flower, petals"
+assets_src/flowers_strawberry/inat_6835499.jpg,https://www.inaturalist.org/photos/6835499,Alex Abair,CC-BY-4.0,flower
+assets_src/fruit_cucumber/inat_244472709.jpg,https://www.inaturalist.org/photos/244472709,"iNaturalist user (CC0, see page)",CC0-1.0,fruit skin
+assets_src/fruit_cucumber/inat_419876494.jpg,https://www.inaturalist.org/photos/419876494,Yannick ST-Jacques Prescod,CC-BY-4.0,fruit skin
+assets_src/fruit_cucumber/inat_520155075.jpg,https://www.inaturalist.org/photos/520155075,jzfu,CC-BY-4.0,fruit skin
+assets_src/fruit_strawberry/inat_181706610.jpg,https://www.inaturalist.org/photos/181706610,Andrew Sebastian,CC-BY-4.0,fruit skin
+assets_src/fruit_strawberry/inat_202450174.jpg,https://www.inaturalist.org/photos/202450174,Bernie Paquette,CC-BY-4.0,fruit skin
+assets_src/fruit_strawberry/inat_306146205.jpg,https://www.inaturalist.org/photos/306146205,潘立傑 LICHIEH_PAN,CC-BY-4.0,fruit surface crop
+assets_src/fruit_strawberry/inat_367433137.jpg,https://www.inaturalist.org/photos/367433137,"iNaturalist user (CC0, see page)",CC0-1.0,fruit skin
+assets_src/fruit_strawberry/inat_392816948.jpg,https://www.inaturalist.org/photos/392816948,Bernie Paquette,CC-BY-4.0,fruit skin
+assets_src/fruit_strawberry/inat_56579556.jpg,https://www.inaturalist.org/photos/56579556,"iNaturalist user (CC0, see page)",CC0-1.0,"fruit skin, fruit surface crop"
+assets_src/fruit_strawberry/inat_56579557.jpg,https://www.inaturalist.org/photos/56579557,"iNaturalist user (CC0, see page)",CC0-1.0,fruit skin
+assets_src/leaves_cucumber/inat_541399021.jpg,https://www.inaturalist.org/photos/541399021,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_cucumber/inat_547948332.jpg,https://www.inaturalist.org/photos/547948332,LKJ,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/inat_559621271.jpg,https://www.inaturalist.org/photos/559621271,"iNaturalist user (CC0, see page)",CC0-1.0,leaf upper side
+assets_src/leaves_cucumber/inat_677689964.jpg,https://www.inaturalist.org/photos/677689964,Mehmet,CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_118.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_12.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf surface crop
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_15.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_17.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_25.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf surface crop
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_26.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_30.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,"leaf surface crop, old or damaged leaf"
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_33.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_40.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf surface crop
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_42.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_anthracnose_46.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_bacterial_wilt_118.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_100.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf underside
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_101.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf underside
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_105.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf surface crop
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_15.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf underside
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_16.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf underside
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_26.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_77.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_91.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_96.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf underside
+assets_src/leaves_cucumber/zenodo16816441_downy_mildew_98.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf underside
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_123.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,"leaf surface crop, leaf upper side"
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_155.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_160.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_29.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_36.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_47.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_58.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_67.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo16816441_fresh_leaf_97.jpg,https://doi.org/10.5281/zenodo.16816441 (derived from https://doi.org/10.17632/y6d3z6f8z9.1),"Menco Tovar, A.C. et al. (curated); original photos: Sultana et al., Cucumber Disease Recognition Dataset",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_flowering_smartphone__flowering_1.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_flowering_smartphone__flowering_17.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_100.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_101.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_102.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_103.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_104.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_105.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_106.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_107.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_108.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_109.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_111.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_112.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_113.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_114.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_115.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_116.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_117.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_118.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_119.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_120.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_121.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_122.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_123.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_124.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_125.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_126.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_127.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_128.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_129.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_130.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_90.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_91.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_93.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_94.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_95.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_96.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_97.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_98.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,old or damaged leaf
+assets_src/leaves_cucumber/zenodo17792265_fruit_setting_smartphone__fruit_setting_99.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_120.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_162.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_183.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_203.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_245.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_129814405.jpg,https://www.inaturalist.org/photos/129814405,undomiel,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_161892864.jpg,https://www.inaturalist.org/photos/161892864,"iNaturalist user (CC0, see page)",CC0-1.0,leaf upper side
+assets_src/leaves_strawberry/inat_161892901.jpg,https://www.inaturalist.org/photos/161892901,"iNaturalist user (CC0, see page)",CC0-1.0,leaf upper side
+assets_src/leaves_strawberry/inat_165160351.jpg,https://www.inaturalist.org/photos/165160351,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_167410757.jpg,https://www.inaturalist.org/photos/167410757,Valeriia Milkina,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_167421239.jpg,https://www.inaturalist.org/photos/167421239,Guzel Zaripova,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_167421244.jpg,https://www.inaturalist.org/photos/167421244,Guzel Zaripova,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_168644435.jpg,https://www.inaturalist.org/photos/168644435,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_176963748.jpg,https://www.inaturalist.org/photos/176963748,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_23679400.jpg,https://www.inaturalist.org/photos/23679400,Crap Fou,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_243852151.jpg,https://www.inaturalist.org/photos/243852151,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_251054611.jpg,https://www.inaturalist.org/photos/251054611,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_251054629.jpg,https://www.inaturalist.org/photos/251054629,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_283916561.jpg,https://www.inaturalist.org/photos/283916561,"iNaturalist user (CC0, see page)",CC0-1.0,leaf upper side
+assets_src/leaves_strawberry/inat_300408781.jpg,https://www.inaturalist.org/photos/300408781,snaily_naily,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_315051453.jpg,https://www.inaturalist.org/photos/315051453,Виктория Билоус,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_326417858.jpg,https://www.inaturalist.org/photos/326417858,Виктория Билоус,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_333152399.jpg,https://www.inaturalist.org/photos/333152399,"iNaturalist user (CC0, see page)",CC0-1.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_371485697.jpg,https://www.inaturalist.org/photos/371485697,Kaden Slone,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_466049361.jpg,https://www.inaturalist.org/photos/466049361,Eric Schmidt,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_490541604.jpg,https://www.inaturalist.org/photos/490541604,"iNaturalist user (CC0, see page)",CC0-1.0,leaf upper side
+assets_src/leaves_strawberry/inat_502343733.jpg,https://www.inaturalist.org/photos/502343733,Алёна Осипова,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_506890417.jpg,https://www.inaturalist.org/photos/506890417,jamie-aa,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_529698300.jpg,https://www.inaturalist.org/photos/529698300,Sergey Basalaev,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_530661082.jpg,https://www.inaturalist.org/photos/530661082,Мирослав Соболев,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_564155930.jpg,https://www.inaturalist.org/photos/564155930,Алёна Осипова,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_594533307.jpg,https://www.inaturalist.org/photos/594533307,Caleb Catto,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_597707276.jpg,https://www.inaturalist.org/photos/597707276,Stanislav Murashkin,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_643911316.jpg,https://www.inaturalist.org/photos/643911316,Татьяна Иванченко,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_656458827.jpg,https://www.inaturalist.org/photos/656458827,Markus Krieger,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_657242112.jpg,https://www.inaturalist.org/photos/657242112,Sergey Basalaev,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_657242153.jpg,https://www.inaturalist.org/photos/657242153,Sergey Basalaev,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_675297019.jpg,https://www.inaturalist.org/photos/675297019,Sergey Basalaev,CC-BY-4.0,leaf upper side
+assets_src/leaves_strawberry/inat_675297023.jpg,https://www.inaturalist.org/photos/675297023,Sergey Basalaev,CC-BY-4.0,leaf underside
+assets_src/leaves_strawberry/inat_692041786.jpg,https://www.inaturalist.org/photos/692041786,Марина Давлетшина,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_758783087.jpg,https://www.inaturalist.org/photos/758783087,Stanislav Murashkin,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_766231295.jpg,https://www.inaturalist.org/photos/766231295,Полина Полежанкина,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_770506920.jpg,https://www.inaturalist.org/photos/770506920,Bartosz Sarnowski,CC-BY-4.0,old or damaged leaf
+assets_src/leaves_strawberry/inat_92252447.jpg,https://www.inaturalist.org/photos/92252447,iljar,CC-BY-4.0,leaf underside
+assets_src/models/cucumber_combo_lassi/cucumber_combo_lassi_original.glb,https://sketchfab.com/3d-models/c5a247bf34164578a03cca7649e9b8a9,"Lassi Kaukonen (Sketchfab, file from Objaverse)",CC-BY-4.0,"smooth long cucumber scan, whole and cut"
+assets_src/models/cucumber_spiny_ruda5/cucumber_spiny_ruda5.glb,https://sketchfab.com/3d-models/9231e77e152d4e54b1673eae6686ba0d,"ruda5 (Sketchfab, file from Objaverse)",CC-BY-4.0,"spiny cucumber scan with dry flower; changed: metres (assumed length), top at the origin"
+assets_src/models/cucumber_spiny_ruda5/cucumber_spiny_ruda5_original.glb,https://sketchfab.com/3d-models/9231e77e152d4e54b1673eae6686ba0d,"ruda5 (Sketchfab, file from Objaverse)",CC-BY-4.0,spiny cucumber scan with dry flower
+assets_src/models/forest_strawberry_nik/forest_strawberry_nik.glb,https://sketchfab.com/3d-models/a28198f79b9744009a3a0f94aa978ccb,"Nik (Sketchfab, file from Objaverse)",CC-BY-4.0,"wild strawberry scan (Fragaria vesca), calyx and pedicel; changed: metres (assumed length), top at the origin"
+assets_src/models/forest_strawberry_nik/forest_strawberry_nik_original.glb,https://sketchfab.com/3d-models/a28198f79b9744009a3a0f94aa978ccb,"Nik (Sketchfab, file from Objaverse)",CC-BY-4.0,"wild strawberry scan (Fragaria vesca), calyx and pedicel"
+assets_src/models/straw3d_fresh/original/sample_10/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_105/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_107/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_109/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_117/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_121/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_129/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_25/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_33/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_36/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_47/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_68/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_75/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_77/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_86/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_89/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_90/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_91/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_92/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_93/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/original/sample_96/,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, original files"
+assets_src/models/straw3d_fresh/straw3d_010.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_025.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_033.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_036.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_047.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_068.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_075.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_077.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_086.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_089.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_090.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_091.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_092.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_093.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_096.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_105.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_107.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_109.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_117.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_121.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/straw3d_fresh/straw3d_129.glb,https://doi.org/10.5281/zenodo.24442899,Gokul S; Sidharthan; Abinaya N S; Resma Madhu P.K,CC-BY-4.0,"strawberry fruit scan, changed: scaled, turned, calyx split off, top closed"
+assets_src/models/strawberry_ripe_risd/strawberry_ripe_risd.glb,https://sketchfab.com/3d-models/a32a74b2b306478dbece5a79c5e5cf23,"RISD Nature Lab (Sketchfab, file from Objaverse)",CC-BY-4.0,"strawberry fruit scan with calyx, ripe; changed: metres (assumed length), top at the origin"
+assets_src/models/strawberry_ripe_risd/strawberry_ripe_risd_original.glb,https://sketchfab.com/3d-models/a32a74b2b306478dbece5a79c5e5cf23,"RISD Nature Lab (Sketchfab, file from Objaverse)",CC-BY-4.0,"strawberry fruit scan with calyx, ripe"
+assets_src/models/strawberry_scan_patritevi/strawberry_scan_patritevi_original.glb,https://sketchfab.com/3d-models/fa37cfb2764f497ca0b07e27870eec4d,"patritevi (Sketchfab, file from Objaverse)",CC-BY-4.0,"strawberry fruit scan with green calyx, light baked in"
+assets_src/models/strawberry_turning_tano/strawberry_turning_tano.glb,https://sketchfab.com/3d-models/c2c6a2248b5241afa048a8449aaa9ba9,"tanophotogrammetry (Sketchfab, file from Objaverse)",CC-BY-4.0,"strawberry fruit scan, pale turning stage; changed: metres (assumed length), top at the origin"
+assets_src/models/strawberry_turning_tano/strawberry_turning_tano_original.glb,https://sketchfab.com/3d-models/c2c6a2248b5241afa048a8449aaa9ba9,"tanophotogrammetry (Sketchfab, file from Objaverse)",CC-BY-4.0,"strawberry fruit scan, pale turning stage"
+assets_src/stems_cucumber/inat_87349358.jpg,https://www.inaturalist.org/photos/87349358,hisnameis mitchell,CC-BY-4.0,stem and petiole strip
+assets_src/stems_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_120.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,stem and petiole strip
+assets_src/stems_cucumber/zenodo17792265_vegetative_growth_smartphone__vegetative_growth_52.heic,https://doi.org/10.5281/zenodo.17792265,"Menco Tovar, A.C.; Serrano Castaneda, J.; Puertas, E.; Martinez-Santos, J.C.",CC-BY-4.0,stem and petiole strip
+assets_src/stems_strawberry/inat_202450174.jpg,https://www.inaturalist.org/photos/202450174,Bernie Paquette,CC-BY-4.0,stem and petiole strip
+assets_src/stems_strawberry/inat_367433137.jpg,https://www.inaturalist.org/photos/367433137,"iNaturalist user (CC0, see page)",CC0-1.0,stem and petiole strip
+assets_src/prepared/strawberry/flower/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/fruit_skin/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/fruit_tile/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/leaf_bottom/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/leaf_top/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/old_leaf/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/petal/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/strawberry/stem/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/flower/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/fruit_skin/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/leaf_bottom/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/leaf_tile/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/leaf_top/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/old_leaf/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
+assets_src/prepared/cucumber/stem/,derived from the photos named in index.json (source_row),see the rows of the source files,CC0-1.0 or CC-BY-4.0 per file (index.json),"cut out, straightened, light flattened"
