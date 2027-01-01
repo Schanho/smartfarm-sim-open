@@ -1,0 +1,42 @@
+// Greenhouse cover: clear glass, or PO / PE film with haze. One single sheet of polygons.
+// The unscattered light passes as fractional cutout opacity, so sun shadow rays really pass (glass BSDFs block the sun in RTX:
+// tested in 5.1). The "present" part of the sheet is a thin scattering skin that glows when the sun is behind it.
+//   direct + (1 - direct) * scatter_transmission = total transmittance
+mdl 1.7;
+import ::df::*;
+import ::state::*;
+import ::math::*;
+import ::tex::*;
+import ::anno::*;
+
+export material SfCover(
+    float direct = 0.62                              [[ anno::soft_range(0.0, 1.0), anno::description("unscattered part of the light. clear glass 0.86, PO film 0.4-0.7, shade cloth 0.3") ]],
+    color scatter_transmission = color(0.62, 0.62, 0.60)  [[ anno::description("diffuse transmittance of the scattering part") ]],
+    color scatter_reflection = color(0.26, 0.26, 0.25)    [[ anno::description("diffuse reflectance of the scattering part") ]],
+    float gloss = 1.0                                [[ anno::soft_range(0.0, 1.0) ]],
+    float roughness = 0.12                           [[ anno::soft_range(0.0, 1.0) ]],
+    uniform float ior = 1.6,
+    uniform texture_2d dirt_tex = texture_2d()       [[ anno::description("raw grey map: 0 = clean, 1 = dirt") ]],
+    float dirt_amount = 0.5                          [[ anno::soft_range(0.0, 1.0) ]],
+    color dirt_color = color(0.30, 0.28, 0.20)
+)
+[[ anno::display_name("Smartfarm cover (glass / film)") ]]
+= let {
+    float3 st = state::texture_coordinate(0);
+    float dirt = tex::texture_isvalid(dirt_tex) ? tex::lookup_float(dirt_tex, float2(st.x, st.y)) * dirt_amount : 0.0;
+    float presence = math::clamp(1.0 - direct * (1.0 - dirt), 0.0, 1.0);
+    float df_dirt = math::clamp(dirt / math::max(presence, 0.001), 0.0, 1.0);
+    color t_all = math::lerp(scatter_transmission, dirt_color * 0.6, df_dirt);
+    color r_all = math::lerp(scatter_reflection, dirt_color, df_dirt);
+    bsdf body = df::weighted_layer(weight: 0.5, normal: state::normal(),
+        layer: df::diffuse_transmission_bsdf(tint: math::min(t_all * 2.0, color(1.0))),
+        base: df::weighted_layer(weight: 1.0, normal: state::normal(), base: bsdf(),
+            layer: df::diffuse_reflection_bsdf(tint: math::min(r_all * 2.0, color(1.0)))));
+    bsdf s = df::fresnel_layer(ior: ior, weight: gloss,
+        layer: df::microfacet_ggx_smith_bsdf(roughness_u: roughness * roughness, tint: color(1.0), mode: df::scatter_reflect), base: body);
+} in material(
+    thin_walled: true,
+    surface: material_surface(scattering: s),
+    backface: material_surface(scattering: s),
+    geometry: material_geometry(cutout_opacity: presence)
+);

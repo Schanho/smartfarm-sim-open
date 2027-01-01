@@ -1,0 +1,98 @@
+// Fruit skin. Two exported materials:
+//   SfFruit    : cheap (real-time training). Diffuse uses a softened normal and a red "bleed" term, gloss uses the full normal.
+//   SfFruitSSS : volumetric subsurface scattering (path traced hero stills).
+mdl 1.7;
+import ::df::*;
+import ::state::*;
+import ::math::*;
+import ::tex::*;
+import ::anno::*;
+import ::OmniSurface::OmniSurfaceBase::*;
+import ::OmniSurface::OmniShared::*;
+
+float3 sf_fruit_normal(uniform texture_2d t, float2 uv, float strength)
+{
+    float3 n = tex::texture_isvalid(t) ? tex::lookup_float3(t, uv) * 2.0 - 1.0 : float3(0.0, 0.0, 1.0);
+    return math::normalize(n.x * strength * state::texture_tangent_u(0)
+                         + n.y * strength * state::texture_tangent_v(0)
+                         + math::max(n.z, 0.05) * state::normal());
+}
+
+export material SfFruit(
+    uniform texture_2d albedo_tex = texture_2d(),
+    uniform texture_2d normal_tex = texture_2d(),
+    uniform texture_2d roughness_tex = texture_2d(),
+    color albedo_tint = color(1.0),
+    float skin_roughness = 0.45        [[ anno::soft_range(0.0, 1.0) ]],
+    float coat_roughness = 0.16        [[ anno::soft_range(0.0, 1.0) ]],
+    float coat_weight = 0.9            [[ anno::soft_range(0.0, 1.0) ]],
+    uniform float ior = 1.45,
+    float normal_strength = 1.0        [[ anno::soft_range(0.0, 3.0) ]],
+    float grazing = 0.40               [[ anno::soft_range(0.0, 1.0), anno::description("reflectivity at the silhouette") ]],
+    float diffuse_normal_factor = 0.45 [[ anno::soft_range(0.0, 1.0), anno::description("softens the diffuse shading like subsurface scattering") ]],
+    color bleed_color = color(0.0)     [[ anno::description("extra saturated diffuse colour added at grazing angles, cheap subsurface look") ]]
+)
+[[ anno::display_name("Smartfarm fruit (cheap)") ]]
+= let {
+    float3 st = state::texture_coordinate(0);
+    float2 uv(st.x, st.y);
+    color alb = (tex::texture_isvalid(albedo_tex) ? tex::lookup_color(albedo_tex, uv) : color(1.0)) * albedo_tint;
+    float rough_mul = tex::texture_isvalid(roughness_tex) ? tex::lookup_float(roughness_tex, uv) * 2.0 : 1.0;
+    float a_skin = math::clamp(skin_roughness * rough_mul, 0.05, 1.0);
+    float a_coat = math::clamp(coat_roughness * rough_mul, 0.03, 1.0);
+    float3 n_full = sf_fruit_normal(normal_tex, uv, normal_strength);
+    float3 n_soft = sf_fruit_normal(normal_tex, uv, normal_strength * diffuse_normal_factor);
+    bsdf diff = df::custom_curve_layer(normal_reflectivity: 0.0, grazing_reflectivity: 1.0, exponent: 3.0, weight: 1.0,
+        layer: df::diffuse_reflection_bsdf(tint: math::min(alb + bleed_color, color(1.0))),
+        base: df::diffuse_reflection_bsdf(tint: alb), normal: n_soft);
+    bsdf skin = df::weighted_layer(weight: 1.0, layer: diff, base: bsdf(), normal: n_soft);
+    bsdf gloss = df::normalized_mix(df::bsdf_component[](
+        df::bsdf_component(0.72, df::microfacet_ggx_smith_bsdf(roughness_u: a_coat * a_coat, tint: color(1.0), mode: df::scatter_reflect)),
+        df::bsdf_component(0.28, df::microfacet_ggx_smith_bsdf(roughness_u: a_skin * a_skin, tint: color(1.0), mode: df::scatter_reflect))));
+    // Schlick curve with a limited grazing value: full Fresnel gave a dark grey rim around the fruit
+    float r0 = (ior - 1.0) * (ior - 1.0) / ((ior + 1.0) * (ior + 1.0));
+    bsdf top = df::custom_curve_layer(normal_reflectivity: r0, grazing_reflectivity: grazing, exponent: 5.0, weight: coat_weight,
+        layer: gloss, base: skin, normal: n_full);
+} in material(
+    surface: material_surface(scattering: top)
+);
+
+// Uses the OmniSurface library that ships with every Kit / Isaac Sim (a hand written volume came out black in RTX 5.1).
+export material SfFruitSSS(
+    uniform texture_2d albedo_tex = texture_2d(),
+    uniform texture_2d normal_tex = texture_2d(),
+    uniform texture_2d roughness_tex = texture_2d(),
+    color albedo_tint = color(1.0),
+    float skin_roughness = 0.45,
+    float coat_roughness = 0.16,
+    float coat_weight = 0.9,
+    uniform float ior = 1.45,
+    float normal_strength = 1.0,
+    float diffuse_normal_factor = 0.6,
+    float sss_weight = 0.75            [[ anno::soft_range(0.0, 1.0), anno::description("part of the diffuse light that enters the flesh") ]],
+    color sss_radius_color = color(1.0, 0.25, 0.12)  [[ anno::description("relative scattering distance of red, green, blue") ]],
+    float sss_radius_m = 0.0015        [[ anno::description("scattering distance of red light in metres") ]]
+)
+[[ anno::display_name("Smartfarm fruit (subsurface)") ]]
+= let {
+    float3 st = state::texture_coordinate(0);
+    float2 uv(st.x, st.y);
+    color alb = (tex::texture_isvalid(albedo_tex) ? tex::lookup_color(albedo_tex, uv) : color(1.0)) * albedo_tint;
+    float rough_mul = tex::texture_isvalid(roughness_tex) ? tex::lookup_float(roughness_tex, uv) * 2.0 : 1.0;
+} in ::OmniSurface::OmniSurfaceBase::OmniSurfaceBase(
+    diffuse_reflection_weight: 1.0,
+    diffuse_reflection_color: alb,
+    specular_reflection_weight: 0.35,
+    specular_reflection_roughness: math::clamp(skin_roughness * rough_mul, 0.05, 1.0),
+    specular_reflection_ior: ior,
+    enable_diffuse_transmission: true,
+    subsurface_weight: sss_weight,
+    subsurface_transmission_color: alb,
+    subsurface_scattering_color: sss_radius_color,
+    subsurface_scale: sss_radius_m,
+    coat_weight: coat_weight,
+    coat_roughness: math::clamp(coat_roughness * rough_mul, 0.03, 1.0),
+    coat_ior: ior,
+    coat_normal: sf_fruit_normal(normal_tex, uv, normal_strength),
+    geometry_normal: sf_fruit_normal(normal_tex, uv, normal_strength * diffuse_normal_factor)
+);

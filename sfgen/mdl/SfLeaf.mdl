@@ -1,0 +1,72 @@
+// Two-sided thin leaf (also petals, sepals, dry leaves): different albedo per side, diffuse transmission, waxy gloss.
+// Physical meaning of the inputs (all linear values after sRGB decode):
+//   R_top, R_bottom : hemispherical reflectance of each side       T : hemispherical transmittance
+//   R + T must stay below 1.
+mdl 1.7;
+import ::df::*;
+import ::state::*;
+import ::math::*;
+import ::tex::*;
+import ::anno::*;
+
+float3 sf_leaf_normal(uniform texture_2d t, float2 uv, float strength)
+{
+    float3 n = tex::texture_isvalid(t) ? tex::lookup_float3(t, uv) * 2.0 - 1.0 : float3(0.0, 0.0, 1.0);
+    return math::normalize(n.x * strength * state::texture_tangent_u(0)
+                         + n.y * strength * state::texture_tangent_v(0)
+                         + math::max(n.z, 0.05) * state::normal());
+}
+
+export material SfLeaf(
+    uniform texture_2d top_albedo_tex = texture_2d()      [[ anno::display_name("Top albedo (sRGB)"), anno::in_group("Albedo") ]],
+    uniform texture_2d bottom_albedo_tex = texture_2d()   [[ anno::display_name("Bottom albedo (sRGB)"), anno::in_group("Albedo") ]],
+    uniform texture_2d transmission_tex = texture_2d()    [[ anno::display_name("Transmission map (sRGB, multiplies the tint)"), anno::in_group("Transmission") ]],
+    uniform texture_2d normal_tex = texture_2d()          [[ anno::display_name("Normal map (raw, OpenGL +Y)"), anno::in_group("Normal") ]],
+    uniform texture_2d roughness_tex = texture_2d()       [[ anno::display_name("Roughness map (raw)"), anno::in_group("Gloss") ]],
+    uniform texture_2d opacity_tex = texture_2d()         [[ anno::display_name("Cutout opacity (raw)"), anno::in_group("Opacity") ]],
+    color top_tint = color(1.0)                           [[ anno::in_group("Albedo") ]],
+    color bottom_tint = color(1.0)                        [[ anno::in_group("Albedo") ]],
+    color transmission_tint = color(0.080, 0.145, 0.014)   [[ anno::in_group("Transmission") ]],
+    float transmission_scale = 1.0                        [[ anno::in_group("Transmission"), anno::soft_range(0.0, 4.0) ]],
+    float roughness_top = 0.42                            [[ anno::in_group("Gloss"), anno::soft_range(0.0, 1.0) ]],
+    float roughness_bottom = 0.65                         [[ anno::in_group("Gloss"), anno::soft_range(0.0, 1.0) ]],
+    float specular_top = 0.85                             [[ anno::in_group("Gloss"), anno::soft_range(0.0, 1.0) ]],
+    float specular_bottom = 0.45                          [[ anno::in_group("Gloss"), anno::soft_range(0.0, 1.0) ]],
+    uniform float ior = 1.42                              [[ anno::in_group("Gloss") ]],
+    float normal_strength = 1.0                           [[ anno::in_group("Normal"), anno::soft_range(0.0, 3.0) ]]
+)
+[[ anno::display_name("Smartfarm leaf"), anno::description("Thin walled, two sided leaf with diffuse transmission") ]]
+= let {
+    float3 st = state::texture_coordinate(0);
+    float2 uv(st.x, st.y);
+    color r_top = (tex::texture_isvalid(top_albedo_tex) ? tex::lookup_color(top_albedo_tex, uv) : color(1.0)) * top_tint;
+    color r_bot = (tex::texture_isvalid(bottom_albedo_tex) ? tex::lookup_color(bottom_albedo_tex, uv) : color(1.0)) * bottom_tint;
+    color t_all = (tex::texture_isvalid(transmission_tex) ? tex::lookup_color(transmission_tex, uv) : color(1.0))
+                  * transmission_tint * transmission_scale;
+    float rough_mul = tex::texture_isvalid(roughness_tex) ? tex::lookup_float(roughness_tex, uv) * 2.0 : 1.0;
+    float a_top = math::clamp(roughness_top * rough_mul, 0.05, 1.0);
+    float a_bot = math::clamp(roughness_bottom * rough_mul, 0.05, 1.0);
+
+    // Transmission and reflection share the light 50/50 (balanced sampling), tints are divided by the weight.
+    // Keep this weighted_layer form: RTX Real-Time 2.0 drops diffuse transmission inside df::normalized_mix (tested, 5.1).
+    bsdf body_top = df::weighted_layer(weight: 0.5, normal: state::normal(),
+        layer: df::diffuse_transmission_bsdf(tint: math::min(t_all * 2.0, color(1.0))),
+        base: df::weighted_layer(weight: 1.0, normal: state::normal(), base: bsdf(),
+            layer: df::diffuse_reflection_bsdf(tint: math::min(r_top * 2.0, color(1.0)))));
+    bsdf body_bot = df::weighted_layer(weight: 0.5, normal: state::normal(),
+        layer: df::diffuse_transmission_bsdf(tint: math::min(t_all * 2.0, color(1.0))),
+        base: df::weighted_layer(weight: 1.0, normal: state::normal(), base: bsdf(),
+            layer: df::diffuse_reflection_bsdf(tint: math::min(r_bot * 2.0, color(1.0)))));
+    bsdf f_top = df::fresnel_layer(ior: ior, weight: specular_top,
+        layer: df::microfacet_ggx_smith_bsdf(roughness_u: a_top * a_top, tint: color(1.0), mode: df::scatter_reflect), base: body_top);
+    bsdf f_bot = df::fresnel_layer(ior: ior, weight: specular_bottom,
+        layer: df::microfacet_ggx_smith_bsdf(roughness_u: a_bot * a_bot, tint: color(1.0), mode: df::scatter_reflect), base: body_bot);
+    float3 nrm = sf_leaf_normal(normal_tex, uv, normal_strength);
+} in material(
+    thin_walled: true,
+    surface: material_surface(scattering: f_top),
+    backface: material_surface(scattering: f_bot),
+    geometry: material_geometry(
+        cutout_opacity: tex::texture_isvalid(opacity_tex) ? tex::lookup_float(opacity_tex, uv) : 1.0,
+        normal: nrm)
+);
